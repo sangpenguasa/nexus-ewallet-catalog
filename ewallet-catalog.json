@@ -1,0 +1,38 @@
+[
+  {
+    "type": "ewallet",
+    "code": "DANA",
+    "name": "DANA",
+    "account_hint": "Nomor HP terdaftar"
+  },
+  {
+    "type": "ewallet",
+    "code": "GOPAY",
+    "name": "GoPay",
+    "account_hint": "Nomor HP terdaftar"
+  },
+  {
+    "type": "ewallet",
+    "code": "OVO",
+    "name": "OVO",
+    "account_hint": "Nomor HP terdaftar"
+  },
+  {
+    "type": "ewallet",
+    "code": "SHOPEEPAY",
+    "name": "ShopeePay",
+    "account_hint": "Nomor HP terdaftar"
+  },
+  {
+    "type": "ewallet",
+    "code": "LINKAJA",
+    "name": "LinkAja",
+    "account_hint": "Nomor HP terdaftar"
+  },
+  {
+    "type": "ewallet",
+    "code": "ASTRAPAY",
+    "name": "AstraPay",
+    "account_hint": "Nomor HP terdaftar"
+  }
+]
